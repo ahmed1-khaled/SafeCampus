@@ -19,7 +19,7 @@ cd dashboard
 ..\.venv\Scripts\python.exe run.py --demo
 ```
 
-Open `http://127.0.0.1:8000/health` to check the service and `http://127.0.0.1:8000/` for the UI. Demo events are separate from live alerts.
+With the service running, check the `/health` endpoint and open the dashboard root path in the browser. Demo events are separate from live alerts.
 
 ## End-to-end video smoke check
 

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07140f">
+  <meta name="description" content="Watch the SafeCampus AI model demo in your browser.">
+  <title>SafeCampus AI — Video Demo</title>
+  <style>
+    :root{color-scheme:dark;--bg:#07140f;--panel:#0d2119;--line:#214333;--text:#f1fbf6;--muted:#adc4b8;--mint:#49e0b1}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at 50% -20%,#174934 0,transparent 58%),var(--bg);font:16px/1.6 "Segoe UI",system-ui,sans-serif;color:var(--text)}
+    .wrap{width:min(1040px,calc(100% - 36px));margin:0 auto;padding:28px 0 54px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:6px 0 28px;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:750;letter-spacing:.02em}
+    .mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#42e1ad,#13845f);display:grid;place-items:center;color:#042116;font-size:20px}
+    .tag{border:1px solid #2d634d;color:#91efce;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700;letter-spacing:.1em}
+    main{padding-top:42px}
+    .eyebrow{color:var(--mint);font-weight:750;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(32px,5.4vw,54px);letter-spacing:-.04em;line-height:1.08;margin:12px 0 15px}
+    .intro{max-width:740px;color:var(--muted);font-size:18px;margin:0 0 28px}
+    .player{overflow:hidden;border:1px solid #28523e;border-radius:18px;background:#000;box-shadow:0 24px 70px #0007}
+    video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#030806}
+    .caption{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);padding:16px 20px;background:linear-gradient(90deg,#10271d,#0a1912);border-top:1px solid var(--line);font-size:14px}
+    .caption strong{color:var(--text)}
+    .note{margin:23px 0 28px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:#0a1b13;color:var(--muted)}
+    .links{display:flex;gap:12px;flex-wrap:wrap}
+    a.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+    .primary{background:var(--mint);color:#052117}
+    .secondary{border:1px solid #32644f;color:var(--text);background:#0c2118}
+    a:focus-visible,video:focus-visible{outline:3px solid #a4ffdf;outline-offset:3px}
+    footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:#89a798;font-size:13px}
+    @media(max-width:560px){.wrap{width:min(100% - 24px,1040px);padding-top:12px}main{padding-top:28px}.intro{font-size:16px}.tag{font-size:10px}.caption{padding:12px;font-size:12px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="mark" aria-hidden="true">S</span><span>SafeCampus AI</span></div>
+      <span class="tag">VIDEO DEMO</span>
+    </header>
+    <main>
+      <div class="eyebrow">Recorded model walkthrough</div>
+      <h1>From detection to human review.</h1>
+      <p class="intro">Watch the original 26-second demo right here. Press play to view it in your browser — there is no separate download step.</p>
+      <section class="player" aria-label="SafeCampus AI model demo video">
+        <video controls playsinline preload="metadata" poster="docs/assets/video-poster.jpg" width="1280" height="720">
+          <source src="media/legacy-model-demo.mp4" type="video/mp4">
+          Sorry, your browser does not support in-page video playback.
+        </video>
+        <div class="caption">
+          <span><strong>SafeCampus AI</strong> · Legacy model demo</span>
+          <span>26 seconds · MP4</span>
+        </div>
+      </section>
+      <p class="note"><strong>Context:</strong> This recording shows an earlier version of the model. It illustrates the demo flow; it is not a benchmark or a claim of validated real-world accuracy. The system is a research prototype, and any alert requires human review.</p>
+      <nav class="links" aria-label="Project links">
+        <a class="button primary" href="https://github.com/ahmed1-khaled/SafeCampus">View source on GitHub</a>
+        <a class="button secondary" href="https://github.com/ahmed1-khaled/SafeCampus/blob/main/README.md">Project README</a>
+      </nav>
+    </main>
+    <footer>SafeCampus AI · Built for research and demonstration. Not a validated campus-security product.</footer>
+  </div>
+</body>
+</html>

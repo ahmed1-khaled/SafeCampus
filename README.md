@@ -33,13 +33,17 @@ flowchart LR
 
 The vision agent reports detections; the verification agent checks their stability; the policy agent filters them; and the dashboard stores cases and human review decisions. A detection alone does not trigger an automatic action.
 
-## Screenshots
+## Video demo
 
-The dashboard screenshot below shows the review interface. Use **Demo data** to explore the interface without connecting a camera.
+Click the thumbnail to play the demo in your browser. The video is hosted with this project, so there is no separate download step.
+
+[![Watch the SafeCampus AI model demo](docs/assets/video-poster.jpg)](https://ahmed1-khaled.github.io/SafeCampus/)
+
+This 26-second recording is from an earlier model version. It shows the demo flow; it is not a benchmark or a claim of validated real-world accuracy.
+
+## Dashboard preview
 
 ![SafeCampus review dashboard](docs/assets/dashboard.png)
-
-A short clip from an earlier version of the model is available in [`media/legacy-model-demo.mp4`](media/legacy-model-demo.mp4). It is included as a historical demo, not as an evaluation of the current release.
 
 ## Run it on Windows
 
@@ -84,19 +88,6 @@ python run_all.py --index 2
 ```
 
 Change the index to match your camera. Use `--device 0` to request the first CUDA GPU when a compatible PyTorch/CUDA setup is installed; otherwise omit it to use the default device.
-
-### 4. Try the dashboard on its own
-
-This is the quickest way to inspect the UI. It uses example data and does not require the vision models or a camera.
-
-```powershell
-cd dashboard
-..\.venv\Scripts\python.exe run.py --demo
-```
-
-Open [http://127.0.0.1:8000](http://127.0.0.1:8000). Stop the service with **Ctrl+C**.
-
-For a double-click launcher on Windows, run `dashboard/start_demo.bat`. For the live dashboard, use `dashboard/start.bat`.
 
 ## Tests
 
