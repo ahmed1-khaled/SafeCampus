@@ -7,6 +7,7 @@ SafeCampus is a campus-safety prototype that connects object detection, temporal
 ![API](https://img.shields.io/badge/API-FastAPI-009688)
 ![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)
 ![Status](https://img.shields.io/badge/status-research%20prototype-orange)
+![Tests](https://github.com/ahmed1-khaled/SafeCampus/actions/workflows/tests.yml/badge.svg)
 
 > **Important:** This is a research and demonstration project, not a validated campus-security product. Detection quality varies by class and environment. Every alert needs human review.
 
@@ -74,7 +75,7 @@ This uses the bundled legacy clip as an input to the current pipeline. Inference
 python run_all.py --no-browser --video media/legacy-model-demo.mp4 --every-n 3
 ```
 
-The dashboard and the two local API agents start first. The video preview opens while frames are processed. To stop the stack, press **Q** in the preview or **Ctrl+C** in the terminal. The dashboard may stay open after video processing ends; stop the terminal to close the remaining services.
+The dashboard and two local API agents start first. The video preview opens while frames are processed. Press **Q** in the preview to stop processing the video; the dashboard stays available for review. Press **Ctrl+C** in the terminal to stop the remaining services.
 
 To use a connected camera instead:
 
