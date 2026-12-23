@@ -1,0 +1,16 @@
+{
+  "policy_version": "0.2-proposed",
+  "status": "proposed_pending_university_signature",
+  "approved_by": "SafeCampus AI team proposal (Person 8), pending university signature",
+  "approved_at": "2026-12-20",
+  "default_cooldown_s": 30,
+  "categories": {
+    "knife":      {"approved": true,  "review_level": "high",   "confidence_threshold": 0.35, "cooldown_s": 10},
+    "suitcase":   {"approved": true,  "review_level": "medium", "confidence_threshold": 0.40},
+    "cigarette":  {"approved": true,  "review_level": "low",    "confidence_threshold": 0.55},
+    "vape":       {"approved": true,  "review_level": "low",    "confidence_threshold": 0.60},
+    "torn_pants": {"approved": true,  "review_level": "low",    "confidence_threshold": 0.50},
+    "smartphone": {"approved": true,  "review_level": "low",    "confidence_threshold": 0.55, "cooldown_s": 60},
+    "smartwatch": {"approved": true,  "review_level": "low",    "confidence_threshold": 0.70, "cooldown_s": 60}
+  }
+}

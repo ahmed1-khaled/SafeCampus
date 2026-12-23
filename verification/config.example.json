@@ -1,0 +1,17 @@
+{
+  "window": 5,
+  "confirm_hits": 3,
+  "stable_hit_ratio": 0.6,
+  "max_age": 5,
+  "max_gap_s": 5.0,
+  "class_stable_conf": {
+    "knife": 0.35,
+    "suitcase": 0.45,
+    "cigarette": 0.35,
+    "vape": 0.45,
+    "torn_pants": 0.5,
+    "smartphone": 0.55,
+    "smartwatch": 0.7
+  },
+  "emit_closed": false
+}

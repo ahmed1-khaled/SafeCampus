@@ -1,0 +1,38 @@
+name: safecampus
+services:
+  database:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: safecampus
+      POSTGRES_DB: safecampus
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run prepare_compose.py first}
+    volumes:
+      - campus_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U safecampus -d safecampus"]
+      interval: 4s
+      timeout: 4s
+      retries: 15
+  web:
+    build: .
+    depends_on:
+      database:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://safecampus:${POSTGRES_PASSWORD}@database:5432/safecampus
+      REVIEWER_KEY: ${REVIEWER_KEY:?Run prepare_compose.py first}
+      POLICY_KEY: ${POLICY_KEY:?Run prepare_compose.py first}
+      STREAM_KEY: ${STREAM_KEY:?Run prepare_compose.py first}
+      SECURE_COOKIE: ${SECURE_COOKIE:-0}
+      ENABLE_DOCS: ${ENABLE_DOCS:-1}
+      RETENTION_HOURS: ${RETENTION_HOURS:-24}
+      HEARTBEAT_SECONDS: ${HEARTBEAT_SECONDS:-30}
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+volumes:
+  campus_db:

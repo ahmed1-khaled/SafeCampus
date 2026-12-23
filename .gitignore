@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+dashboard/.local/
+dashboard/.venv/
+**/keys.env
+**/compose.env
+
+# Local databases and logs
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.db
+*.log
+policy/alerts.jsonl
+
+# Training runs and temporary outputs
+runs/
+wandb/
+mlruns/
+outputs/
+results/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

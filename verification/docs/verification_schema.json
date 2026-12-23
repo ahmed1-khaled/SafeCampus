@@ -1,0 +1,167 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SafeCampus Verification Agent event (Person 7 -> Person 8)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "verification_id",
+    "event",
+    "status",
+    "reason",
+    "reason_text",
+    "source_id",
+    "session_id",
+    "track_id",
+    "class_name",
+    "event_type",
+    "temp_person_id",
+    "timestamp",
+    "first_seen",
+    "stability",
+    "detection_ref",
+    "model_version",
+    "human_review_required",
+    "automatic_action"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "verification_id": {
+      "type": "string"
+    },
+    "event": {
+      "enum": [
+        "new",
+        "upgraded",
+        "closed"
+      ],
+      "description": "new = first verdict for a track; upgraded = needs_review became stable; closed = track ended (only with --emit-closed)"
+    },
+    "status": {
+      "enum": [
+        "stable",
+        "needs_review"
+      ]
+    },
+    "reason": {
+      "enum": [
+        "consistent_detection",
+        "intermittent_detection",
+        "low_confidence",
+        "intermittent_low_confidence",
+        "track_closed"
+      ]
+    },
+    "reason_text": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "session_id": {
+      "type": "string",
+      "description": "changes when the stream restarts; anonymous IDs are only meaningful inside one session"
+    },
+    "track_id": {
+      "type": "string",
+      "description": "e.g. knife-001, unique per source session"
+    },
+    "class_name": {
+      "type": "string"
+    },
+    "event_type": {
+      "enum": [
+        "object_detected",
+        "object_overlaps_person_box"
+      ]
+    },
+    "temp_person_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^Person_[0-9]{2,}$",
+      "description": "anonymous, session-only; NOT an identity"
+    },
+    "timestamp": {
+      "type": "string"
+    },
+    "first_seen": {
+      "type": "string"
+    },
+    "stability": {
+      "type": "object",
+      "required": [
+        "hits_in_window",
+        "window_frames",
+        "hit_ratio",
+        "avg_confidence",
+        "max_confidence",
+        "total_hits",
+        "duration_s"
+      ],
+      "properties": {
+        "hits_in_window": {
+          "type": "integer"
+        },
+        "window_frames": {
+          "type": "integer"
+        },
+        "hit_ratio": {
+          "type": "number"
+        },
+        "avg_confidence": {
+          "type": "number"
+        },
+        "max_confidence": {
+          "type": "number"
+        },
+        "total_hits": {
+          "type": "integer"
+        },
+        "duration_s": {
+          "type": "number"
+        }
+      }
+    },
+    "detection_ref": {
+      "type": "object",
+      "required": [
+        "first_frame_id",
+        "last_frame_id",
+        "last_bbox",
+        "image_size"
+      ],
+      "properties": {
+        "first_frame_id": {
+          "type": "integer"
+        },
+        "last_frame_id": {
+          "type": "integer"
+        },
+        "last_bbox": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "image_size": {
+          "type": "object"
+        }
+      }
+    },
+    "model_version": {
+      "type": "string"
+    },
+    "human_review_required": {
+      "const": true
+    },
+    "automatic_action": {
+      "const": false
+    }
+  }
+}

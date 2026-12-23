@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>SafeCampus AI · Campus overview</title>
+<link rel="icon" href="/static/mark.svg">
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/demo.js"></script>
+<script defer src="/static/app.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="i-grid" viewBox="0 0 32 32"><rect x="3" y="3" width="10" height="11" fill="none" rx="2.5" stroke="currentColor" stroke-width="2"/><rect x="3" y="19" width="10" height="10" fill="none" rx="2.5" stroke="currentColor" stroke-width="2"/><rect x="19" y="19" width="10" height="10" fill="none" rx="2.5" stroke="currentColor" stroke-width="2"/><rect x="18.4" y="2.2" width="11.8" height="12.3" fill="var(--ink2, currentColor)" rx="3" stroke="none" stroke-width="1"/></symbol>
+<symbol id="i-bell" viewBox="0 0 32 32"><path d="M16 4a9 9 0 0 0-9 9q0 5-3 8v2h24v-2l-3-7" fill="var(--ink2, currentColor)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="0.19"/><path d="M18 4a9 9 0 0 0-11 9q0 5-3 8v2h24v-2q-3-3-3-7M12 27q4 5 8 0" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /><circle cx="24" cy="7" r="4" fill="var(--ink2, currentColor)" stroke="var(--ink2, currentColor)" stroke-width="1"/></symbol>
+<symbol id="i-cam" viewBox="0 0 32 32"><path d="m3 10 3-6 21 6-5 9-17-5Z" fill="var(--ink2, currentColor)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="0.19"/><path d="m3 10 3-6 21 6-5 9-17-5Z" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /><path d="M25.3 14l4 1.5-2.7 6-4-1.6" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><path d="m14 17-3 7H4M3 19v10" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-pulse" viewBox="0 0 32 32"><path d="M2 17h6l4-12 7 22 4-13 2 3h5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-flag" viewBox="0 0 32 32"><path d="M6 5q6-3 12 0t9 0v13q-4 3-10 0t-11 0Z" fill="var(--ink2, currentColor)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="0.32"/><path d="M6 29V5q6-3 12 0t9 0v13q-4 3-10 0t-11 0" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-knife" viewBox="0 0 32 32"><path d="M29 3Q28 15 18 20l-6-6Z" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" /><path d="M13.5 15.5 4.3 24.7a2.2 2.2 0 0 0 3.1 3.1l9.2-9.2" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-vape" viewBox="0 0 32 32"><rect x="7" y="12" width="11" height="16" fill="none" rx="2" stroke="currentColor" stroke-width="2.15"/><path d="M10 12V6h5v6M12.5 6V2.5m0 14v2" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /><path d="M21 9c0-4 6-2 6-7M22 15c0-3 6-1 6-6" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-suitcase" viewBox="0 0 32 32"><rect x="4" y="8" width="24" height="19" fill="none" rx="3" stroke="currentColor" stroke-width="2.1"/><path d="M12 8V4h8v4M9 27v2m14-2v2" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /><path d="M11 13v9m10-9v9" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-cigarette" viewBox="0 0 32 32"><path d="M3 20h21v6H3Zm7 0v6m18-6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M21 15c2-6-7-4-5-11M27 15c1-7-6-6-4-12" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-torn_pants" viewBox="0 0 32 32"><path d="M8 4h16l3 24h-8l-3-14-3 14H5ZM8 9h16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><path d="M8 20h5m6-4h5" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-smartphone" viewBox="0 0 32 32"><rect x="9" y="3" width="14" height="26" rx="3" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 25h4" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-smartwatch" viewBox="0 0 32 32"><rect x="8" y="9" width="16" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 9l1-6h8l1 6M11 23l1 6h8l1-6M16 13v3h3" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-tick" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="m10 16 4 4 8-9" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-x" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="m12 12 8 8m0-8-8 8" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-signal" viewBox="0 0 32 32"><path d="M11.5 10a8 8 0 0 0 0 12M20.5 10a8 8 0 0 1 0 12M8 6a13 13 0 0 0 0 20M24 6a13 13 0 0 1 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="16" cy="16" r="3" fill="var(--ink2, currentColor)" stroke="none" stroke-width="1"/></symbol>
+<symbol id="i-clock" viewBox="0 0 32 32"><path d="M16 3A13 13 0 0 1 28 21L16 16Z" fill="var(--ink2, currentColor)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/><path d="M16 3a13 13 0 1 1-10.8 5.8" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /><path d="M16 8v8l6 3" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" /><path d="M4 4v6h6" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-layers" viewBox="0 0 32 32"><path d="M2.5 9 16 2.6 29.5 9 16 15.4Z" fill="var(--ink2, currentColor)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="0.19"/><path d="M2.5 9 16 2.6 29.5 9 16 15.4Z" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /><path d="M3 16l13 6.2L29 16" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><path d="M3 22.8 16 29l13-6.2" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-verify" viewBox="0 0 32 32"><path d="M16 2 28 6v9q0 9-12 15Q4 24 4 15V6Z" fill="var(--ink2, currentColor)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="0.19"/><path d="M16 2 28 6v9q0 9-12 15Q4 24 4 15V6Z" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /><path d="m10.3 15 3.9 4 7.8-8" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-archive" viewBox="0 0 32 32"><path d="M5 4h22v7H5Z" fill="var(--ink2, currentColor)" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="0.19"/><rect x="2.8" y="4" width="26.4" height="6.9" fill="none" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M5 11v13q0 2 2 2h7M27 11v3m-15 2h6" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /><circle cx="23.5" cy="23" r="6.9" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2"/><path d="m21.2 20.7 4.6 4.6m0-4.6-4.6 4.6" fill="none" stroke="var(--ink2, currentColor)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.6 2.6 5.8-6"/></symbol>
+<symbol id="i-dismiss" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6m0-6-6 6"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-date" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+<symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 10a9 9 0 0 1 15-5l3 3m0-5v5h-5M21 14A9 9 0 0 1 6 19l-3-3m0 5v-5h5"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6q0 7-8 11-8-4-8-11V5Z"/><path d="m8.5 11.5 2.5 2.6 4.8-5"/></symbol>
+<symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"/></symbol>
+<symbol id="i-inbox" viewBox="0 0 24 24"><path d="m3 12 3-8h12l3 8v7a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1Z"/><path d="M3 12h5l2 3h4l2-3h5"/></symbol>
+<symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 7h7m4 0h7M3 17h4m4 0h10M10 4v6M8 14v6"/></symbol>
+<symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></symbol>
+</svg>
+<aside class="rail" id="rail" hidden>
+ <img class="brand-mark" src="/static/mark.svg" alt="" width="39" height="39">
+ <nav id="nav" aria-label="Workspace">
+  <button data-page="home" aria-current="page"><svg aria-hidden="true"><use href="#i-grid"/></svg> Overview</button>
+  <button data-page="alerts"><svg aria-hidden="true"><use href="#i-bell"/></svg> Alerts<span id="nav-count" class="sr"></span></button>
+  <button data-page="cameras"><svg aria-hidden="true"><use href="#i-cam"/></svg> Cameras</button>
+ </nav>
+ <button id="profile" aria-label="Reviewer menu" aria-haspopup="dialog" title="Reviewer menu"><span class="avatar">RV</span></button>
+</aside>
+<header>
+ <div class="wrap bar">
+  <div class="brand"><img src="/static/mark.svg" width="32" height="32" alt="">SafeCampus AI</div>
+  <div id="crumbs" hidden><svg aria-hidden="true"><use href="#i-next"/></svg> <span id="crumb">Overview</span></div>
+  <div id="tools" hidden>
+   <button id="source" aria-haspopup="dialog"><i></i><span id="mode"></span><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <p id="loading" role="status">Connecting to SafeCampus…</p>
+ <section id="login" class="panel" hidden>
+  <div class="tile"><svg><use href="#i-shield"/></svg></div>
+  <h1>Reviewer sign in</h1><p>Use your reviewer key to access the live dashboard.</p>
+  <form id="login-form"><label for="key">Reviewer key</label>
+  <input id="key" type="password" autocomplete="current-password" required placeholder="Enter your access key">
+  <p class="error" id="login-error" role="alert"></p>
+  <button class="primary">Sign in <svg><use href="#i-arrow"/></svg></button></form>
+  <button class="link" id="demo-login">Explore demo data</button>
+ </section>
+
+ <div id="workspace" hidden>
+  <section class="hero">
+   <svg class="waves" viewBox="0 0 524 153" preserveAspectRatio="none" aria-hidden="true"><path d="M 0 153 Q 124 8 263 78 T 524 32"/><path d="M 0 153 Q 124 21 263 84 T 524 43"/><path d="M 0 153 Q 124 34 263 90 T 524 54"/><path d="M 0 153 Q 124 47 263 96 T 524 65"/><path d="M 0 153 Q 124 60 263 102 T 524 76"/><path d="M 0 153 Q 124 73 263 108 T 524 87"/><path d="M 0 153 Q 124 86 263 114 T 524 98"/></svg>
+   <div class="heading">
+    <h1 id="title">Campus overview</h1>
+    <div class="actions">
+     <label class="time-select" id="time-control"><svg><use href="#i-date"/></svg><select id="period" aria-label="Time range"><option value="24">Last 24 hours</option><option value="12">Last 12 hours</option><option value="6">Last 6 hours</option></select><svg><use href="#i-down"/></svg></label>
+     <button id="queue" class="primary">Review queue <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+   </div>
+   <div id="stats" aria-label="Filter alerts by status">
+    <button data-filter=""><svg aria-hidden="true"><use href="#i-layers"/></svg> <span>All alerts</span><strong id="total">—</strong></button>
+    <button data-filter="pending"><svg aria-hidden="true"><use href="#i-clock"/></svg> <span>Pending review</span><strong id="pending">—</strong></button>
+    <button data-filter="confirmed"><svg aria-hidden="true"><use href="#i-verify"/></svg> <span>Confirmed</span><strong id="confirmed">—</strong></button>
+    <button data-filter="dismissed"><svg aria-hidden="true"><use href="#i-archive"/></svg> <span>Dismissed</span><strong id="dismissed">—</strong></button>
+   </div>
+  </section>
+  <p role="alert" id="failure" hidden></p>
+  <div id="home">
+   <section class="panel activity">
+    <div class="panel-head"><h2><svg aria-hidden="true"><use href="#i-pulse"/></svg> Alert activity</h2><div class="legend"><span>All alerts</span><span>High priority</span></div></div>
+    <div id="timeline" tabindex="0" role="group" aria-label="Alerts by time of receipt. Use arrow keys for values."></div>
+   </section>
+   <section class="panel breakdown">
+    <div class="panel-head"><h2><svg aria-hidden="true"><use href="#i-layers"/></svg> By category</h2></div>
+    <div id="legend-list"></div>
+   </section>
+  </div>
+  <div id="tabs" role="group" aria-label="Review status" hidden>
+   <button data-status="pending">Pending <span id="count-pending"></span></button>
+   <button data-status="confirmed">Confirmed <span id="count-confirmed"></span></button>
+   <button data-status="dismissed">Dismissed <span id="count-dismissed"></span></button>
+   <button data-status="">All alerts <span id="count-total"></span></button>
+  </div>
+  <div id="content">
+   <section id="log">
+    <div class="panel-head" id="recent-head"><h2><svg aria-hidden="true"><use href="#i-bell"/></svg> Recent alerts</h2><button id="all-alerts" class="link">View all <svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+    <div id="filters" hidden>
+     <div class="searchbar">
+      <label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Search alerts or cameras" aria-label="Search alerts or cameras" maxlength="64"></label>
+      <button id="toggle-filters" aria-label="Show filters" aria-controls="filter-list" aria-expanded="false"><svg aria-hidden="true"><use href="#i-filter"/></svg> <span>Filters</span><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+     </div>
+     <div id="filter-list" hidden>
+      <select id="category" aria-label="Category"><option value="">All categories</option><option value="knife">Knife</option><option value="suitcase">Suitcase</option><option value="cigarette">Cigarette</option><option value="vape">Vape</option><option value="torn_pants">Torn pants</option><option value="smartphone">Smartphone</option><option value="smartwatch">Smartwatch</option></select>
+      <select id="priority" aria-label="Priority"><option value="">All priorities</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select>
+      <button class="link" id="reset">Reset filters</button>
+     </div>
+    </div>
+    <table aria-label="Campus alerts">
+     <thead><tr id="columns"></tr></thead>
+     <tbody id="rows"></tbody>
+    </table>
+    <div id="empty" hidden><svg aria-hidden="true"><use href="#i-inbox"/></svg><h3 id="empty-title"></h3><p id="empty-description"></p></div>
+    <div id="pager" hidden><span id="range"></span><button id="prev" class="icon" aria-label="Previous page"><svg aria-hidden="true"><use href="#i-next"/></svg></button><button id="next" class="icon" aria-label="Next page"><svg aria-hidden="true"><use href="#i-next"/></svg></button></div>
+   </section>
+   <div id="inspector" hidden>
+    <div id="pick-alert"><svg aria-hidden="true"><use href="#i-inbox"/></svg><h2>Select an alert</h2><p>Choose a row to see the details.</p></div>
+    <section id="detail" aria-labelledby="detail-heading" hidden>
+     <div class="summary">
+      <div id="detail-icon"></div>
+      <div><h2 id="detail-heading">Alert details</h2><span id="alert-id"></span></div>
+      <button class="icon" id="close-detail" aria-label="Close alert"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+     </div>
+     <dl id="fields"></dl>
+     <details id="more-info"><summary>Event details</summary><dl id="extra-fields"></dl></details>
+     <form id="decision">
+      <label for="note">Review note <span>(optional)</span></label>
+      <textarea id="note" maxlength="300" rows="3" dir="auto" placeholder="Add context for this decision…" aria-describedby="consequence"></textarea>
+      <div class="decision-actions">
+       <button type="submit" value="dismissed" id="dismiss"><svg aria-hidden="true"><use href="#i-x"/></svg> Dismiss</button>
+       <button type="submit" value="confirmed" class="primary" id="confirm"><svg aria-hidden="true"><use href="#i-ok"/></svg> Confirm alert</button>
+      </div>
+      <p id="consequence"></p>
+     </form>
+     <p id="review-error" role="alert" class="error"></p>
+    </section>
+   </div>
+  </div>
+  <section id="sources" hidden>
+   <div id="cam-summary" aria-label="Camera states"></div>
+   <div class="panel-head"><h2 id="cam-title">Camera status</h2>
+    <select id="cam-filter" aria-label="Camera state"><option value="">All states</option><option value="online">Online</option><option value="stale">Stale</option><option value="offline">Offline</option></select>
+   </div>
+   <div id="cameras"></div>
+  </section>
+  <footer>
+   <div><span id="connection"></span><span id="subtitle"></span></div>
+   <button class="link" id="refresh" title="Refresh dashboard"><svg aria-hidden="true"><use href="#i-refresh"/></svg> Refresh</button>
+  </footer>
+ </div>
+</main>
+<dialog id="detail-dialog" aria-labelledby="detail-heading"></dialog>
+<dialog id="final-check" aria-labelledby="final-title">
+ <h2 id="final-title">Save this decision?</h2>
+ <p id="final-text"></p>
+ <div class="decision-actions"><button type="button" data-close>Cancel</button><button class="primary" id="save">Save final decision</button></div>
+</dialog>
+<dialog id="mode-box" aria-labelledby="mode-title">
+ <div class="panel-head"><h2 id="mode-title">Data source</h2><button class="icon" data-close aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+ <p id="mode-description"></p>
+ <button id="switch-mode" class="primary"></button>
+ <button id="reset-demo">Reset demo data</button>
+</dialog>
+<dialog id="account" aria-labelledby="account-title">
+ <div class="panel-head"><h2 id="account-title">Reviewer</h2><button class="icon" data-close aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+ <p id="who"></p><p id="account-source"></p>
+ <button id="logout">Sign out</button>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
